@@ -1,0 +1,26 @@
+:root {
+  font-family: Arial, sans-serif;
+}
+
+input, select {
+  padding: 10px;
+  font-size: large;
+}
+
+select {
+  padding: 10px;
+  font-size: large;
+  width: 100px;
+}
+
+button {
+  padding: 10px;
+  font-weight: bold;
+  font-size: large;
+  width: 100px;
+}
+
+#result {
+  font-weight: bold;
+  font-size: x-large;
+}
