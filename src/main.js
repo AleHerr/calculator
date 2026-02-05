@@ -5,8 +5,8 @@ const app = document.querySelector('#app');
 
 app.innerHTML = `
   <div>
-    <input id="a" type="number" placeholder="Number 1" />
-    <input id="b" type="number" placeholder="Number 2" />
+    <input id="a" type="number" placeholder="Liczba 1" />
+    <input id="b" type="number" placeholder="Liczba 2" />
 
     <select id="op">
       <option value="+">+</option>
